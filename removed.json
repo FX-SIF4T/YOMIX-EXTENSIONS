@@ -1,0 +1,14 @@
+{
+ "generated": "2026-12-07T00:39:20Z",
+ "removed": [
+  {
+   "name": "DailymotionProvider",
+   "internalName": "DailymotionProvider",
+   "repoUrl": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json",
+   "repoName": "Luna712's CloudStream extension repository",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/luna712-luna712-cloudstream-extensions/DailymotionProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  }
+ ]
+}
