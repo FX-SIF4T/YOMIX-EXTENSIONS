@@ -1,0 +1,83 @@
+# Sample CircleCI config for YOMIX Extension Market.
+# Copy this file to .circleci/config.yml on the main branch of YOMIX-SOURCE.
+#
+# One-time setup:
+# 1. Connect CircleCI to YOMIX-SOURCE and grant its GitHub App access to that repository.
+# 2. Create a new, repository-scoped SSH deploy key for YOMIX-EXTENSIONS. Add its public key
+#    there with write access; add its private key to CircleCI Project Settings > SSH Keys.
+# 3. Replace the fingerprint placeholder below with the SHA256 fingerprint shown by CircleCI.
+# 4. In CircleCI Project Settings > Project Setup, add a schedule trigger for config branch `main`
+#    and checkout branch `main`, using cron `17 20 */3 * *` (UTC), to approximate every 3 days.
+#
+# Important: fix the current builder's handling of author-disabled (status 0) extensions before
+# enabling this pipeline; otherwise one disabled entry can trip the 40% network-outage guard.
+# The schedule is created in CircleCI's web app. The deploy key is stored in CircleCI, not GitHub Actions.
+# This simple sample runs on every push to main and on the schedule. It builds only index.json
+# and mirrored CloudStream packages; it does not build the separate sources.json catalog.
+
+version: 2.1
+
+jobs:
+  build-and-publish:
+    docker:
+      - image: cimg/python:3.12
+    resource_class: small
+    environment:
+      DATA_REPOSITORY: FX-SIF4T/YOMIX-EXTENSIONS
+      CURATED_ONLY: "1"
+      DISCOVERY: "0"
+    steps:
+      - checkout
+
+      # Make the added CircleCI SSH key available to the publish step.
+      - add_ssh_keys:
+          fingerprints:
+            - "SHA256:REPLACE_WITH_CIRCLECI_ADDITIONAL_SSH_KEY_FINGERPRINT"
+
+      - run:
+          name: Pin GitHub SSH host key
+          command: |
+            set -euo pipefail
+            mkdir -p "$HOME/.ssh"
+            chmod 700 "$HOME/.ssh"
+            printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$HOME/.ssh/known_hosts_yomix"
+            chmod 600 "$HOME/.ssh/known_hosts_yomix"
+
+      - run:
+          name: Open the existing public data branch, if present
+          command: bash .github/scripts/open-data-branch.sh extensions out
+
+      - run:
+          name: Build curated-only Extension Market
+          command: python3 .github/scripts/build_extension_market.py out
+          no_output_timeout: 30m
+
+      - run:
+          name: Publish to YOMIX-EXTENSIONS
+          command: |
+            set -euo pipefail
+            cd out
+            rm -rf .git
+            cat > README.md <<'MD'
+            # Extension Market (auto-generated)
+
+            Rebuilt by CircleCI from the curated configuration in the private `YOMIX-SOURCE` repository.
+            `files/` contains verified mirrored CloudStream extension packages; `index.json` is the catalog
+            read by the YOMIX app. Do not edit generated files by hand.
+            MD
+            sed -i 's/^            //' README.md
+            git init -q -b extensions
+            git config user.name "YOMIX Extension Market Publisher"
+            git config user.email "fx-sif4t@users.noreply.github.com"
+            git add -A
+            git commit -q -m "extensions: index $(date -u +%Y-%m-%dT%H:%MZ)"
+            export GIT_SSH_COMMAND="ssh -o StrictHostKeyChecking=yes -o UserKnownHostsFile=$HOME/.ssh/known_hosts_yomix"
+            git push -q -f "git@github.com:${DATA_REPOSITORY}.git" extensions:extensions
+
+workflows:
+  extension-market:
+    jobs:
+      - build-and-publish:
+          filters:
+            branches:
+              only: main

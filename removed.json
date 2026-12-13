@@ -1,0 +1,491 @@
+{
+ "generated": "2026-12-13T20:45:51Z",
+ "removed": [
+  {
+   "name": "Henaojara",
+   "internalName": "Henaojara",
+   "repoUrl": "https://raw.githubusercontent.com/tigre9725/latino/main/repo.json",
+   "repoName": "LATINO",
+   "url": "https://raw.githubusercontent.com/Kraptor123/Cs-Karma/builds/Henaojara.cs3",
+   "kind": "dead",
+   "reason": "download failed: HTTP Error 404: Not Found"
+  },
+  {
+   "name": ".Extension Rating تقييم الاضافات",
+   "internalName": "Rate",
+   "repoUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/main/repo.json",
+   "repoName": "3rabi عربي",
+   "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Rate.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Anime] AnimeflvProvider",
+   "internalName": "AnimeflvProvider",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/e28f49ac130e11588aec9d7f8cc7aa0bfcf9e4c7/AnimeflvProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Anime] AnimeSaturn",
+   "internalName": "AnimeSaturn",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/543c33667352605244e0d419cc09bd9e5b88660c/AnimeSaturn.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Indian] BdixICCFtp",
+   "internalName": "BdixICCFtp",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/BdixICCFtp.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Indian] DoFlixProvider",
+   "internalName": "DoFlixProvider",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/bc9b9aa050f0f9b1b7b0034d354994003e516214/DoFlixProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Indian] EmwBD",
+   "internalName": "EmwBD",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/EmwBD.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Indian] HDOProvider",
+   "internalName": "HDOProvider",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/f629c7ce2f09e1643ac4149a793c20c0901c6f91/HDOProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Live] BdixMyMovieBazarTV",
+   "internalName": "BdixMyMovieBazarTV",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/BdixMyMovieBazarTV.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Live] BdixRoarZoneTV",
+   "internalName": "BdixRoarZoneTV",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/BdixRoarZoneTV.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Movies] AltaDefinizione",
+   "internalName": "AltaDefinizione",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/543c33667352605244e0d419cc09bd9e5b88660c/AltaDefinizione.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Movies] CB01",
+   "internalName": "CB01",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/543c33667352605244e0d419cc09bd9e5b88660c/CB01.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Movies] CorsaroNero",
+   "internalName": "CorsaroNero",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/31c79e490597bffe98c2fd2fd250be1ca67d62a8/CorsaroNero.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Other] IfsaLog",
+   "internalName": "IfsaLog",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/maarrem/cs-Kekik/51034df969e134e1347f4a3abe1e57063474a95f/IfsaLog.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Sports] FootReplays",
+   "internalName": "FootReplays",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/FootReplays.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Sports] FullReplays",
+   "internalName": "FullReplays",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/6b0289627011f5a397255bae7b13db8d689e01a5/FullReplays.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "AltaDefinizione",
+   "internalName": "AltaDefinizione",
+   "repoUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/repo.json",
+   "repoName": "doGior's Had Enough",
+   "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/AltaDefinizione.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "AltaDefinizione",
+   "internalName": "AltaDefinizione",
+   "repoUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
+   "repoName": "DieGon Repository",
+   "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/AltaDefinizione.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "AnimeflvProvider",
+   "internalName": "AnimeflvProvider",
+   "repoUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/repo.json",
+   "repoName": "Storm-ext Fork by redblacker8",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AnimeflvProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "AnimeflvProvider",
+   "internalName": "AnimeflvProvider",
+   "repoUrl": "https://raw.githubusercontent.com/tigre9725/latino/main/repo.json",
+   "repoName": "LATINO",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/AnimeflvProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "AnimeSaturn",
+   "internalName": "AnimeSaturn",
+   "repoUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
+   "repoName": "DieGon Repository",
+   "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/AnimeSaturn.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "BdixCloudTV",
+   "internalName": "BdixCloudTV",
+   "repoUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+   "repoName": "Redowan's BDIX repository",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixCloudTV.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "BdixDflix",
+   "internalName": "BdixDflix",
+   "repoUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+   "repoName": "Redowan's BDIX repository",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixDflix.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "BdixDhakaFlix",
+   "internalName": "BdixDhakaFlix",
+   "repoUrl": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/master/repo.json",
+   "repoName": "Redowan's BDIX repository",
+   "url": "https://raw.githubusercontent.com/redowan99/Redowan-CloudStream/builds/BdixDhakaFlix.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "CB01",
+   "internalName": "CB01",
+   "repoUrl": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/repo.json",
+   "repoName": "DieGon Repository",
+   "url": "https://raw.githubusercontent.com/DieGon7771/ItaliaInStreaming/builds/CB01.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Cima4uForumProvider",
+   "internalName": "Cima4uForumProvider",
+   "repoUrl": "https://raw.githubusercontent.com/ramailo1/arprov/main/repo.json",
+   "repoName": "Arabic CloudStream Repo",
+   "url": "https://raw.githubusercontent.com/ramailo1/arprov/builds/Cima4uForumProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Cimatn",
+   "internalName": "Cimatn",
+   "repoUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/main/repo.json",
+   "repoName": "3rabi عربي",
+   "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/Cimatn.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "CorsaroNero",
+   "internalName": "CorsaroNero",
+   "repoUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/repo.json",
+   "repoName": "doGior's Had Enough",
+   "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/CorsaroNero.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "DailymotionProvider",
+   "internalName": "DailymotionProvider",
+   "repoUrl": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/master/repo.json",
+   "repoName": "Luna712's CloudStream extension repository",
+   "url": "https://raw.githubusercontent.com/Luna712/Luna712-CloudStream-Extensions/builds/DailymotionProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Dflix",
+   "internalName": "Dflix",
+   "repoUrl": "https://raw.githubusercontent.com/niloy-sarker/niloy-cloudstream/master/repo.json",
+   "repoName": "Niloy's BDIX Repo",
+   "url": "https://raw.githubusercontent.com/Niloy-Sarker/niloy-cloudstream/builds/Dflix.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Flixvision",
+   "internalName": "Flixvision",
+   "repoUrl": "https://raw.githubusercontent.com/latrixz/cloudstream-asian/code/repo.json",
+   "repoName": "CloudStream Asian",
+   "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/5d5082c4065cfb4efd6daac2e343658d774e93c6/Flixvision.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "GateAnimeProvider",
+   "internalName": "GateAnimeProvider",
+   "repoUrl": "https://raw.githubusercontent.com/ramailo1/arprov/main/repo.json",
+   "repoName": "Arabic CloudStream Repo",
+   "url": "https://raw.githubusercontent.com/ramailo1/arprov/builds/GateAnimeProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "HDOProvider",
+   "internalName": "HDOProvider",
+   "repoUrl": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/CNC.json",
+   "repoName": "CNC Repo(All Language)",
+   "url": "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/builds/HDOProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Hentaicop",
+   "internalName": "Hentaicop",
+   "repoUrl": "https://raw.githubusercontent.com/zivalez/zvlzplay/builds/repo.json",
+   "repoName": "zvlzPlay",
+   "url": "https://cloudstream.zvlz.my.id/builds/Hentaicop.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "HentaiUkrProvider",
+   "internalName": "HentaiUkrProvider",
+   "repoUrl": "https://raw.githubusercontent.com/CakesTwix/cloudstream-extensions-uk/master/repo.json",
+   "repoName": "CakesTwix Providers Repository Codeberg",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/cakestwix-cloudstream-extensions-uk/HentaiUkrProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "King",
+   "internalName": "King",
+   "repoUrl": "https://raw.githubusercontent.com/zivalez/zvlzplay/builds/repo.json",
+   "repoName": "zvlzPlay",
+   "url": "https://cloudstream.zvlz.my.id/builds/King.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "KingV2",
+   "internalName": "KingV2",
+   "repoUrl": "https://raw.githubusercontent.com/zivalez/zvlzplay/builds/repo.json",
+   "repoName": "zvlzPlay",
+   "url": "https://cloudstream.zvlz.my.id/builds/KingV2.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "LoveFilm",
+   "internalName": "LoveFilm",
+   "repoUrl": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/main/repo.json",
+   "repoName": "blackhope01",
+   "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/LoveFilm.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "OscarTv",
+   "internalName": "OscarTv",
+   "repoUrl": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/main/repo.json",
+   "repoName": "3rabi عربي",
+   "url": "https://raw.githubusercontent.com/Abodabodd/re-3arabi/builds/OscarTv.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "PelisflixProvider",
+   "internalName": "PelisflixProvider",
+   "repoUrl": "https://raw.githubusercontent.com/mehmet0303-g/cloudstream-extensions-multilingual/builds/repo.json",
+   "repoName": "Multilingual providers repository",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/mehmet0303-g-cloudstream-extensions-multilingual/PelisflixProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "PeliSmartProvider",
+   "internalName": "PeliSmartProvider",
+   "repoUrl": "https://raw.githubusercontent.com/mehmet0303-g/cloudstream-extensions-multilingual/builds/repo.json",
+   "repoName": "Multilingual providers repository",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/mehmet0303-g-cloudstream-extensions-multilingual/PeliSmartProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Pelisplus4KProvider",
+   "internalName": "Pelisplus4KProvider",
+   "repoUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/repo.json",
+   "repoName": "Storm-ext Fork by redblacker8",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/Pelisplus4KProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Pelisplus4KProvider",
+   "internalName": "Pelisplus4KProvider",
+   "repoUrl": "https://raw.githubusercontent.com/tigre9725/latino/main/repo.json",
+   "repoName": "LATINO",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/Pelisplus4KProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "PelisplusHDProvider",
+   "internalName": "PelisplusHDProvider",
+   "repoUrl": "https://raw.githubusercontent.com/mehmet0303-g/cloudstream-extensions-multilingual/builds/repo.json",
+   "repoName": "Multilingual providers repository",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/mehmet0303-g-cloudstream-extensions-multilingual/PelisplusHDProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "ReyDonghuaProvider",
+   "internalName": "ReyDonghuaProvider",
+   "repoUrl": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/repo.json",
+   "repoName": "Storm-ext Fork by redblacker8",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/ReyDonghuaProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "ReyDonghuaProvider",
+   "internalName": "ReyDonghuaProvider",
+   "repoUrl": "https://raw.githubusercontent.com/tigre9725/latino/main/repo.json",
+   "repoName": "LATINO",
+   "url": "https://raw.githubusercontent.com/redblacker8/storm-ext/builds/ReyDonghuaProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Tafdi",
+   "internalName": "Tafdi",
+   "repoUrl": "https://raw.githubusercontent.com/safarxe/cloudstream/main/repo.json",
+   "repoName": "Safarxe CloudStream",
+   "url": "https://raw.githubusercontent.com/safarxe/CloudStream/builds/Tafdi.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "TmdbProvider",
+   "internalName": "TmdbProvider",
+   "repoUrl": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/main/repo.json",
+   "repoName": "blackhope01",
+   "url": "https://raw.githubusercontent.com/blackhope01/cloudstream-plugins/builds/TmdbProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "Trjvod",
+   "internalName": "Trjvod",
+   "repoUrl": "https://raw.githubusercontent.com/latrixz/cloudstream-asian/code/repo.json",
+   "repoName": "CloudStream Asian",
+   "url": "https://raw.githubusercontent.com/Latrixz/cloudstream-asian/5d5082c4065cfb4efd6daac2e343658d774e93c6/Trjvod.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "WiojeltSpor",
+   "internalName": "WiojeltSpor",
+   "repoUrl": "https://raw.githubusercontent.com/wiojelt/turkspor/main/repo.json",
+   "repoName": "TurkSpor",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/wiojelt-turkspor/WiojeltSpor.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "XcineProvider",
+   "internalName": "XcineProvider",
+   "repoUrl": "https://raw.githubusercontent.com/mehmet0303-g/cloudstream-extensions-multilingual/builds/repo.json",
+   "repoName": "Multilingual providers repository",
+   "url": "https://raw.githubusercontent.com/FX-SIF4T/YOMIX-EXTENSIONS/extensions/files/mehmet0303-g-cloudstream-extensions-multilingual/XcineProvider.cs3",
+   "kind": "disabled",
+   "reason": "marked down by its author (status 0)"
+  },
+  {
+   "name": "[Other] AniyomiProvider",
+   "internalName": "AniyomiProvider",
+   "repoUrl": "https://raw.githubusercontent.com/admknight/cloudstreamextensions/master/repo.json",
+   "repoName": "Adam Knight Mega Repo",
+   "url": "https://raw.githubusercontent.com/CranberrySoup/AniyomiCompatExtension/0a539fd454179399dd34b38ef5d4d3db49ce4971/AniyomiProvider.cs3",
+   "kind": "unsafe",
+   "reason": "loads more code at run time (BaseDexClassLoader)"
+  },
+  {
+   "name": "MovieFox",
+   "internalName": "MovieFox",
+   "repoUrl": "https://raw.githubusercontent.com/techmind09/hungrysturdy/main/repo.json",
+   "repoName": "Hungry Birds Extensions",
+   "url": "https://raw.githubusercontent.com/techmind09/hungrysturdy/builds/MovieFox.cs3",
+   "kind": "unsafe",
+   "reason": "loads more code at run time (DexClassLoader)"
+  },
+  {
+   "name": "StreamCenter",
+   "internalName": "StreamCenter",
+   "repoUrl": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/repo.json",
+   "repoName": "doGior's Had Enough",
+   "url": "https://raw.githubusercontent.com/doGior/doGiorsHadEnough/builds/StreamCenter.cs3",
+   "kind": "unsafe",
+   "reason": "carries extra code: libass/arm64-v8a/libstreamcenter_ass.so, libass/armeabi-v7a/libstreamcenter_ass.so, libass/x86/libstreamcenter_ass.so"
+  }
+ ]
+}
